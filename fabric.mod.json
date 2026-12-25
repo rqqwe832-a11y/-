@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "id": "pvpglass",
+  "version": "2.0.0",
+  "name": "PvP Glass",
+  "environment": "client",
+  "entrypoints": { "client": ["dev.pvpglass.PvpGlass"] },
+  "depends": { "fabricloader": ">=0.19.5", "minecraft": "26.3", "java": ">=25", "fabric-api": "*" }
+}
